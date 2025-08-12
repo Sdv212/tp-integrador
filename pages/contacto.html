@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Austral - Contacto</title>
+  <link rel="stylesheet" href="../css/style.css" class="css" />
+  <link rel="shortcut icon" href="../assets/img/favicon.png" type="image/x-icon" />
+</head>
+<body>
+
+  <header class="header header--main">
+    <div class="header__logo">
+      <img class="logo" src="../assets/img/logo1.png" alt="logo1.png" />
+    </div>
+  </header>
+
+  <nav class="navbar navbar--main">
+    <ul class="nav-links nav-links--main carrito">
+      <li class="nav-links__item"><a href="../index.html" class="nav-links__link">INICIO</a></li>
+      <li class="nav-links__item"><a href="../pages/femeninos.html" class="nav-links__link">FEMENINOS</a></li>
+      <li class="nav-links__item"><a href="../pages/masculinos.html" class="nav-links__link">MASCULINOS</a></li>
+      <li class="nav-links__item"><a href="../pages/contacto.html" class="nav-links__link nav-links__link--active">CONTACTO</a></li>
+      <li class="nav-links__item">
+        <a href="../pages/carrito.html" class="nav-links__link">
+          <img src="../assets/img/carritoBlanco.png" alt="carrito" width="25px" />
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <main class="formulario formulario--contacto">
+    <h1 class="formulario__title">Contacto</h1>
+
+    <form action="" class="formulario__form">
+      <label for="nombre" class="formulario__label">Nombre:</label>
+      <input type="text" name="nombre" id="nombre" placeholder="ej:Juan Perez" required class="formulario__input" />
+
+      <label for="email" class="formulario__label">Email:</label>
+      <input type="email" name="email" placeholder="ejemplo@email.com" required class="formulario__input" />
+
+      <label for="texto" class="formulario__label">Texto:</label>
+      <textarea name="texto" id="texto" placeholder="mensaje" class="formulario__textarea" required></textarea><br />
+
+      <button type="submit" class="button button--enviar formulario__button">Enviar</button>
+    </form>
+  </main>
+
+</body>
+</html>
